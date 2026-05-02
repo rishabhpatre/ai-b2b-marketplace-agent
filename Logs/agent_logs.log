@@ -1,0 +1,344 @@
+2026-05-02 12:38:07,963 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 12:38:08,019 - INFO - Loading faiss with AVX512 support.
+2026-05-02 12:38:08,044 - INFO - Successfully loaded faiss with AVX512 support.
+2026-05-02 12:38:13,872 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:38:13,883 - ERROR - Query: What is the price of SKF 6205?
+2026-05-02 12:38:13,883 - ERROR - Error: name 'conversation_history' is not defined
+2026-05-02 12:38:13,883 - ERROR - Latency: 1.03 sec
+2026-05-02 12:38:14,753 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:38:15,364 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 12:38:15,421 - ERROR - Query: Suggest bearings for heavy load
+2026-05-02 12:38:15,421 - ERROR - Error: name 'conversation_history' is not defined
+2026-05-02 12:38:15,421 - ERROR - Latency: 1.54 sec
+2026-05-02 12:38:16,226 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:38:16,227 - ERROR - Query: I have a complaint
+2026-05-02 12:38:16,227 - ERROR - Error: name 'conversation_history' is not defined
+2026-05-02 12:38:16,227 - ERROR - Latency: 0.81 sec
+2026-05-02 12:38:17,419 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:38:17,940 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 12:38:17,974 - ERROR - Query: Trigger failure
+2026-05-02 12:38:17,974 - ERROR - Error: name 'conversation_history' is not defined
+2026-05-02 12:38:17,974 - ERROR - Latency: 1.30 sec
+2026-05-02 12:40:13,715 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:40:13,717 - ERROR - Query: What is the price of SKF 6205?
+2026-05-02 12:40:13,718 - ERROR - Error: name 'conversation_history' is not defined
+2026-05-02 12:40:13,718 - ERROR - Latency: 0.81 sec
+2026-05-02 12:40:14,900 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:40:15,436 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 12:40:15,483 - ERROR - Query: Suggest bearings for heavy load
+2026-05-02 12:40:15,483 - ERROR - Error: name 'conversation_history' is not defined
+2026-05-02 12:40:15,483 - ERROR - Latency: 1.77 sec
+2026-05-02 12:40:16,262 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:40:16,263 - ERROR - Query: I have a complaint
+2026-05-02 12:40:16,263 - ERROR - Error: name 'conversation_history' is not defined
+2026-05-02 12:40:16,263 - ERROR - Latency: 0.78 sec
+2026-05-02 12:41:18,335 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 12:41:24,090 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:41:24,092 - INFO - Query: What is the price of SKF 6205?
+2026-05-02 12:41:24,092 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 12:41:24,092 - INFO - Latency: 0.92 sec
+2026-05-02 12:41:24,960 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:41:25,568 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 12:41:25,620 - ERROR - Query: Suggest bearings for heavy load
+2026-05-02 12:41:25,620 - ERROR - Error: name 'feedback_store' is not defined
+2026-05-02 12:41:25,620 - ERROR - Latency: 1.53 sec
+2026-05-02 12:41:26,420 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:41:26,422 - INFO - Query: I have a complaint
+2026-05-02 12:41:26,422 - INFO - Response: Your query has been escalated to a human expert.
+2026-05-02 12:41:26,422 - INFO - Latency: 0.80 sec
+2026-05-02 12:41:27,903 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:41:28,725 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 12:41:28,779 - ERROR - Query: Trigger failure
+2026-05-02 12:41:28,779 - ERROR - Error: name 'feedback_store' is not defined
+2026-05-02 12:41:28,779 - ERROR - Latency: 1.82 sec
+2026-05-02 12:43:19,995 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 12:43:25,680 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:43:25,682 - INFO - Query: What is the price of SKF 6205?
+2026-05-02 12:43:25,682 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 12:43:25,682 - INFO - Latency: 1.01 sec
+2026-05-02 12:43:26,548 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:43:27,065 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 12:43:28,264 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:43:28,266 - INFO - Query: Suggest bearings for heavy load
+2026-05-02 12:43:28,266 - INFO - Response: For heavy load applications, roller bearings are more suitable due to their larger contact area, which effectively distributes the load. You may also consider angular contact bearings if your application requires handling both radial and axial loads.
+2026-05-02 12:43:28,266 - INFO - Latency: 2.58 sec
+2026-05-02 12:43:28,971 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:43:28,972 - INFO - Query: I have a complaint
+2026-05-02 12:43:28,972 - INFO - Response: Your query has been escalated to a human expert.
+2026-05-02 12:43:28,972 - INFO - Latency: 0.71 sec
+2026-05-02 12:43:30,330 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:43:31,188 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 12:43:32,288 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:43:32,289 - INFO - Query: Trigger failure
+2026-05-02 12:43:32,289 - INFO - Response: Could you please provide more details about the trigger failure you're experiencing? This will help in addressing your concern effectively.
+2026-05-02 12:43:32,289 - INFO - Latency: 2.74 sec
+2026-05-02 12:44:55,575 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 12:44:55,577 - ERROR - Query: Suggest bearings for heavy load
+2026-05-02 12:44:55,577 - ERROR - Error: 'NoneType' object has no attribute 'invoke'
+2026-05-02 12:44:55,577 - ERROR - Latency: 1.65 sec
+2026-05-02 12:47:01,614 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 13:44:24,230 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 13:44:24,284 - INFO - Loading faiss with AVX512 support.
+2026-05-02 13:44:24,307 - INFO - Successfully loaded faiss with AVX512 support.
+2026-05-02 13:44:29,476 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 13:44:29,486 - INFO - Query: What is the price of SKF 6205?
+2026-05-02 13:44:29,486 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 13:44:29,486 - INFO - Latency: 0.87 sec
+2026-05-02 13:44:31,023 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 13:44:31,621 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 13:44:33,128 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 13:44:33,129 - INFO - Query: Suggest bearings for heavy load
+2026-05-02 13:44:33,129 - INFO - Response: For heavy load applications, roller bearings are recommended due to their larger contact area, which effectively distributes the load. Angular contact bearings can also be suitable if the application involves both radial and axial loads. If you need specific product recommendations or further details, please let me know!
+2026-05-02 13:44:33,129 - INFO - Latency: 3.64 sec
+2026-05-02 13:44:33,876 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 13:44:33,877 - INFO - Query: I have a complaint
+2026-05-02 13:44:33,877 - INFO - Response: Your query has been escalated to a human expert.
+2026-05-02 13:44:33,877 - INFO - Latency: 0.75 sec
+2026-05-02 13:44:36,248 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 13:44:36,249 - ERROR - Query: Suggest bearings for heavy load
+2026-05-02 13:44:36,249 - ERROR - Error: 'NoneType' object has no attribute 'invoke'
+2026-05-02 13:44:36,249 - ERROR - Latency: 1.93 sec
+2026-05-02 13:44:37,270 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 13:44:46,221 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:05:24,077 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:05:24,132 - INFO - Loading faiss with AVX512 support.
+2026-05-02 14:05:24,155 - INFO - Successfully loaded faiss with AVX512 support.
+2026-05-02 14:05:29,593 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:05:29,602 - INFO - Query: What is the price of SKF 6205?
+2026-05-02 14:05:29,602 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:05:29,602 - INFO - Latency: 1.05 sec
+2026-05-02 14:05:30,489 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:05:31,033 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:05:32,635 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:05:32,636 - INFO - Query: Suggest bearings for heavy load
+2026-05-02 14:05:32,636 - INFO - Response: For heavy load applications, roller bearings are recommended due to their larger contact area, which effectively distributes the load. Angular contact bearings can also be suitable if the application involves both radial and axial loads. If you need specific product recommendations or further details, please let me know.
+2026-05-02 14:05:32,636 - INFO - Latency: 3.03 sec
+2026-05-02 14:05:33,448 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:05:33,449 - INFO - Query: I have a complaint
+2026-05-02 14:05:33,449 - INFO - Response: Your query has been escalated to a human expert.
+2026-05-02 14:05:33,449 - INFO - Latency: 0.81 sec
+2026-05-02 14:05:35,007 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:05:35,009 - INFO - Query: What is the price of SKF 6205?
+2026-05-02 14:05:35,009 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:05:35,009 - INFO - Latency: 1.10 sec
+2026-05-02 14:05:35,929 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:05:36,396 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:05:37,786 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:05:37,787 - INFO - Query: Which bearing is best for heavy load?
+2026-05-02 14:05:37,787 - INFO - Response: For heavy load applications, roller bearings are generally the best choice due to their larger contact area, which distributes the load more effectively. If you're considering specific types, angular contact bearings can also handle significant loads, but roller bearings are typically preferred for heavy-duty scenarios.
+2026-05-02 14:05:37,787 - INFO - Latency: 2.78 sec
+2026-05-02 14:05:38,696 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:05:38,697 - INFO - Query: I have a complaint
+2026-05-02 14:05:38,697 - INFO - Response: Your query has been escalated to a human expert.
+2026-05-02 14:05:38,697 - INFO - Latency: 0.91 sec
+2026-05-02 14:05:39,539 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:05:39,541 - INFO - Query: Suggest bearings and price of 6205
+2026-05-02 14:05:39,541 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:05:39,541 - INFO - Latency: 0.84 sec
+2026-05-02 14:05:42,633 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:05:43,163 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:05:45,168 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:05:45,169 - INFO - Query: What is the best bearing?
+2026-05-02 14:05:45,169 - INFO - Response: The best bearing depends on your specific application. For high-speed applications, precision ball bearings or angular contact bearings are recommended. If you're dealing with heavy loads, roller bearings may be more suitable due to their larger contact area. If you provide more details about your application, I can help narrow down the options further.
+2026-05-02 14:05:45,169 - INFO - Latency: 5.63 sec
+2026-05-02 14:42:37,800 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:42:43,364 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:42:43,366 - INFO - Query: What is the price of SKF 6205?
+2026-05-02 14:42:43,366 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:42:43,366 - INFO - Latency: 1.03 sec
+2026-05-02 14:42:44,419 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:42:45,121 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:42:46,433 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:42:46,434 - INFO - Query: Suggest bearings for heavy load
+2026-05-02 14:42:46,434 - INFO - Response: For heavy load applications, roller bearings are more suitable due to their larger contact area, which effectively distributes the load. You may also consider angular contact bearings if your application requires handling both radial and axial loads.
+2026-05-02 14:42:46,434 - INFO - Latency: 3.07 sec
+2026-05-02 14:42:47,213 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:42:47,214 - INFO - Query: I have a complaint
+2026-05-02 14:42:47,214 - INFO - Response: Your query has been escalated to a human expert.
+2026-05-02 14:42:47,214 - INFO - Latency: 0.78 sec
+2026-05-02 14:42:48,576 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:42:48,578 - INFO - Query: What is the price of SKF 6205?
+2026-05-02 14:42:48,578 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:42:48,578 - INFO - Latency: 0.90 sec
+2026-05-02 14:43:57,425 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:43:57,428 - INFO - Query: What is the price of SKF 6205?
+2026-05-02 14:43:57,428 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:43:57,428 - INFO - Latency: 1.11 sec
+2026-05-02 14:43:58,485 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:43:59,330 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:43:59,869 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:44:01,056 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:44:01,057 - INFO - Query: Which bearing is best for heavy load?
+2026-05-02 14:44:01,057 - INFO - Response: For heavy load applications, roller bearings are generally the best choice due to their larger contact area, which distributes the load more effectively.
+2026-05-02 14:44:01,057 - INFO - Latency: 2.57 sec
+2026-05-02 14:44:02,085 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:44:02,940 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:44:02,942 - INFO - Query: I have a complaint
+2026-05-02 14:44:02,942 - INFO - Response: Your query has been escalated to a human expert.
+2026-05-02 14:44:02,942 - INFO - Latency: 0.86 sec
+2026-05-02 14:44:04,085 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:44:05,022 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:44:05,023 - INFO - Query: Suggest bearings and price of 6205
+2026-05-02 14:44:05,024 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:44:05,024 - INFO - Latency: 0.94 sec
+2026-05-02 14:44:06,784 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:44:10,927 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:44:11,601 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:44:13,432 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:44:13,433 - INFO - Query: What is the best bearing?
+2026-05-02 14:44:13,433 - INFO - Response: The best bearing depends on your specific application. For high-speed applications, precision ball bearings or angular contact bearings are recommended. If you're dealing with heavy loads, roller bearings may be more suitable due to their larger contact area. If you provide more details about your application, I can help narrow down the options further.
+2026-05-02 14:44:13,433 - INFO - Latency: 6.65 sec
+2026-05-02 14:44:14,768 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:45:29,362 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:45:29,365 - INFO - Query: What is the price of SKF 6205?
+2026-05-02 14:45:29,365 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:45:29,365 - INFO - Latency: 0.78 sec
+2026-05-02 14:45:30,891 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:45:31,754 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:45:32,191 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:45:33,557 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:45:33,558 - INFO - Query: Which bearing is best for heavy load?
+2026-05-02 14:45:33,559 - INFO - Response: For heavy load applications, roller bearings are generally the best choice due to their larger contact area, which effectively distributes the load. If you need more specific recommendations based on your application, feel free to provide additional details.
+2026-05-02 14:45:33,559 - INFO - Latency: 2.67 sec
+2026-05-02 14:45:34,648 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:45:35,455 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:45:35,456 - INFO - Query: I have a complaint
+2026-05-02 14:45:35,456 - INFO - Response: Your query has been escalated to a human expert.
+2026-05-02 14:45:35,456 - INFO - Latency: 0.81 sec
+2026-05-02 14:45:36,537 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:45:37,335 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:45:37,338 - INFO - Query: Suggest bearings and price of 6205
+2026-05-02 14:45:37,338 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:45:37,338 - INFO - Latency: 0.80 sec
+2026-05-02 14:45:38,283 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:45:39,204 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:45:39,791 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:45:41,267 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:45:41,269 - INFO - Query: What is the best bearing?
+2026-05-02 14:45:41,269 - INFO - Response: The best bearing depends on your specific application. For high-speed applications, precision ball bearings or angular contact bearings are recommended. If you're dealing with heavy loads, roller bearings may be more suitable due to their larger contact area. If you provide more details about your application, I can help narrow down the options further.
+2026-05-02 14:45:41,269 - INFO - Latency: 2.98 sec
+2026-05-02 14:45:42,722 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:47:20,173 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:47:20,176 - INFO - Query: What is the price of SKF 6205?
+2026-05-02 14:47:20,176 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:47:20,176 - INFO - Latency: 0.93 sec
+2026-05-02 14:47:21,563 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:47:22,434 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:47:22,918 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:47:24,112 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:47:24,113 - INFO - Query: Which bearing is best for heavy load?
+2026-05-02 14:47:24,113 - INFO - Response: For heavy load applications, roller bearings are generally the best choice due to their larger contact area, which effectively distributes the load. If you need more specific recommendations based on your application, feel free to provide additional details.
+2026-05-02 14:47:24,113 - INFO - Latency: 2.55 sec
+2026-05-02 14:47:25,388 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:47:26,163 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:47:26,164 - INFO - Query: I have a complaint
+2026-05-02 14:47:26,164 - INFO - Response: Your query has been escalated to a human expert.
+2026-05-02 14:47:26,164 - INFO - Latency: 0.78 sec
+2026-05-02 14:47:27,468 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:47:28,480 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:47:28,483 - INFO - Query: Suggest bearings and price of 6205
+2026-05-02 14:47:28,483 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:47:28,483 - INFO - Latency: 1.01 sec
+2026-05-02 14:47:29,424 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:47:30,315 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:47:30,874 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:47:32,890 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:47:32,891 - INFO - Query: What is the best bearing?
+2026-05-02 14:47:32,892 - INFO - Response: The best bearing depends on your specific application. For high-speed applications, precision ball bearings or angular contact bearings are recommended. If you're dealing with heavy loads, roller bearings may be more suitable due to their larger contact area. If you provide more details about your application, I can help narrow down the options further.
+2026-05-02 14:47:32,892 - INFO - Latency: 3.47 sec
+2026-05-02 14:47:34,108 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:49:10,174 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:49:10,176 - INFO - Query: What is the price of SKF 6205?
+2026-05-02 14:49:10,176 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:49:10,176 - INFO - Latency: 0.95 sec
+2026-05-02 14:49:11,385 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:49:12,269 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:49:12,772 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:49:14,088 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:49:14,089 - INFO - Query: Which bearing is best for heavy load?
+2026-05-02 14:49:14,090 - INFO - Response: For heavy load applications, roller bearings are generally the best choice due to their larger contact area, which effectively distributes the load. If you need more specific recommendations based on your application, feel free to provide additional details.
+2026-05-02 14:49:14,090 - INFO - Latency: 2.70 sec
+2026-05-02 14:49:15,618 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:49:16,512 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:49:16,513 - INFO - Query: I have a complaint
+2026-05-02 14:49:16,513 - INFO - Response: Your query has been escalated to a human expert.
+2026-05-02 14:49:16,513 - INFO - Latency: 0.89 sec
+2026-05-02 14:49:17,531 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:49:18,770 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:49:18,772 - INFO - Query: Suggest bearings and price of 6205
+2026-05-02 14:49:18,772 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:49:18,772 - INFO - Latency: 1.24 sec
+2026-05-02 14:49:19,731 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:49:20,542 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:49:21,010 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:49:22,632 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:49:22,633 - INFO - Query: What is the best bearing?
+2026-05-02 14:49:22,633 - INFO - Response: The best bearing depends on your specific application. For high-speed applications, precision ball bearings or angular contact bearings are recommended. If you need to support heavy loads, roller bearings may be more suitable due to their larger contact area. If you can provide more details about your application, I can help narrow down the options further.
+2026-05-02 14:49:22,633 - INFO - Latency: 2.90 sec
+2026-05-02 14:49:23,849 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:50:42,834 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:50:42,836 - INFO - Query: What is the price of SKF 6205?
+2026-05-02 14:50:42,836 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:50:42,836 - INFO - Latency: 0.84 sec
+2026-05-02 14:50:51,633 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:50:51,636 - INFO - Query: What is the price of SKF 6205?
+2026-05-02 14:50:51,636 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:50:51,636 - INFO - Latency: 0.95 sec
+2026-05-02 14:52:11,787 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:52:11,789 - INFO - Query: What is the price of SKF 6205?
+2026-05-02 14:52:11,789 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:52:11,789 - INFO - Latency: 1.02 sec
+2026-05-02 14:52:13,089 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:52:14,002 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:52:15,589 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:52:16,862 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:52:16,864 - INFO - Query: Which bearing is best for heavy load?
+2026-05-02 14:52:16,864 - INFO - Response: For heavy load applications, roller bearings are generally the best choice due to their larger contact area, which distributes the load more effectively. They are designed to handle higher loads compared to ball bearings.
+2026-05-02 14:52:16,864 - INFO - Latency: 3.77 sec
+2026-05-02 14:52:18,173 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:52:18,939 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:52:18,940 - INFO - Query: I have a complaint
+2026-05-02 14:52:18,941 - INFO - Response: Your query has been escalated to a human expert.
+2026-05-02 14:52:18,941 - INFO - Latency: 0.77 sec
+2026-05-02 14:52:20,267 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:52:21,086 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:52:21,088 - INFO - Query: Suggest bearings and price of 6205
+2026-05-02 14:52:21,088 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:52:21,088 - INFO - Latency: 0.82 sec
+2026-05-02 14:52:22,121 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:52:22,954 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:52:23,474 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:52:24,994 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:52:24,995 - INFO - Query: What is the best bearing?
+2026-05-02 14:52:24,995 - INFO - Response: The best bearing depends on your specific application. For high-speed applications, precision ball bearings or angular contact bearings are recommended. If you're dealing with heavy loads, roller bearings may be more suitable due to their larger contact area. If you provide more details about your application, I can help narrow down the options further.
+2026-05-02 14:52:24,995 - INFO - Latency: 2.87 sec
+2026-05-02 14:52:26,203 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:53:36,061 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:53:36,062 - INFO - Query: What is the price of SKF 6205?
+2026-05-02 14:53:36,062 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:53:36,063 - INFO - Latency: 0.97 sec
+2026-05-02 14:53:37,115 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:53:38,004 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:53:38,577 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:53:39,854 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:53:39,855 - INFO - Query: Which bearing is best for heavy load?
+2026-05-02 14:53:39,855 - INFO - Response: For heavy load applications, roller bearings are generally the best choice due to their larger contact area, which effectively distributes the load. If you need more specific recommendations based on your application, feel free to provide additional details.
+2026-05-02 14:53:39,855 - INFO - Latency: 2.74 sec
+2026-05-02 14:53:41,029 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:53:41,835 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:53:41,836 - INFO - Query: I have a complaint
+2026-05-02 14:53:41,836 - INFO - Response: Your query has been escalated to a human expert.
+2026-05-02 14:53:41,836 - INFO - Latency: 0.81 sec
+2026-05-02 14:53:43,005 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:53:43,982 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:53:43,985 - INFO - Query: Suggest bearings and price of 6205
+2026-05-02 14:53:43,985 - INFO - Response: Price of SKF 6205 is 450 INR
+2026-05-02 14:53:43,985 - INFO - Latency: 0.98 sec
+2026-05-02 14:53:45,100 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:53:46,108 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:53:46,900 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-05-02 14:53:48,377 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-02 14:53:48,378 - INFO - Query: What is the best bearing?
+2026-05-02 14:53:48,378 - INFO - Response: The best bearing depends on your specific application. For high-speed applications, precision ball bearings or angular contact bearings are recommended. If you're dealing with heavy loads, roller bearings may be more suitable due to their larger contact area. If you provide more details about your application, I can help narrow down the options further.
+2026-05-02 14:53:48,378 - INFO - Latency: 3.28 sec
+2026-05-02 14:53:49,488 - INFO - HTTP Request: POST https://openai.vocareum.com/v1/chat/completions "HTTP/1.1 200 OK"
